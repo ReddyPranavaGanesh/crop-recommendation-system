@@ -1,0 +1,14 @@
+# Data handling and numerical computing
+pandas
+numpy
+
+# Machine learning and model serialization
+scikit-learn
+joblib
+
+# Data visualization
+matplotlib
+seaborn
+
+# Interactive web application
+streamlit

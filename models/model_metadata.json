@@ -1,0 +1,141 @@
+{
+  "best_model_name": "Random Forest",
+  "selection_metric": "Macro F1-Score, then Test Accuracy, then 5-Fold CV Accuracy",
+  "test_accuracy": 0.995455,
+  "precision_macro": 0.995671,
+  "recall_macro": 0.995455,
+  "f1_macro": 0.995452,
+  "cv_mean_accuracy": 0.99375,
+  "split_ratio": {
+    "train": 1760,
+    "test": 440,
+    "stratified": true
+  },
+  "model_comparison": [
+    {
+      "name": "Decision Tree",
+      "slug": "decision_tree",
+      "scaling": "None (Tree-based)",
+      "test_accuracy": 0.979545,
+      "precision_macro": 0.980598,
+      "recall_macro": 0.979545,
+      "f1_macro": 0.979423,
+      "cv_mean_accuracy": 0.985227
+    },
+    {
+      "name": "Random Forest",
+      "slug": "random_forest",
+      "scaling": "None (Tree-based)",
+      "test_accuracy": 0.995455,
+      "precision_macro": 0.995671,
+      "recall_macro": 0.995455,
+      "f1_macro": 0.995452,
+      "cv_mean_accuracy": 0.99375
+    },
+    {
+      "name": "KNN",
+      "slug": "knn",
+      "scaling": "StandardScaler",
+      "test_accuracy": 0.979545,
+      "precision_macro": 0.980356,
+      "recall_macro": 0.979545,
+      "f1_macro": 0.979283,
+      "cv_mean_accuracy": 0.965341
+    },
+    {
+      "name": "SVM",
+      "slug": "svm",
+      "scaling": "StandardScaler",
+      "test_accuracy": 0.984091,
+      "precision_macro": 0.98561,
+      "recall_macro": 0.984091,
+      "f1_macro": 0.984038,
+      "cv_mean_accuracy": 0.978977
+    }
+  ],
+  "confusion_matrix_files": {
+    "Decision Tree": "confusion_matrix_decision_tree.png",
+    "Random Forest": "confusion_matrix_random_forest.png",
+    "KNN": "confusion_matrix_knn.png",
+    "SVM": "confusion_matrix_svm.png"
+  },
+  "feature_columns": [
+    "N",
+    "P",
+    "K",
+    "temperature",
+    "humidity",
+    "ph",
+    "rainfall"
+  ],
+  "classes": [
+    "apple",
+    "banana",
+    "blackgram",
+    "chickpea",
+    "coconut",
+    "coffee",
+    "cotton",
+    "grapes",
+    "jute",
+    "kidneybeans",
+    "lentil",
+    "maize",
+    "mango",
+    "mothbeans",
+    "mungbean",
+    "muskmelon",
+    "orange",
+    "papaya",
+    "pigeonpeas",
+    "pomegranate",
+    "rice",
+    "watermelon"
+  ],
+  "feature_ranges": {
+    "N": {
+      "min": 0.0,
+      "max": 140.0,
+      "mean": 50.55,
+      "median": 37.0
+    },
+    "P": {
+      "min": 5.0,
+      "max": 145.0,
+      "mean": 53.36,
+      "median": 51.0
+    },
+    "K": {
+      "min": 5.0,
+      "max": 205.0,
+      "mean": 48.15,
+      "median": 32.0
+    },
+    "temperature": {
+      "min": 8.83,
+      "max": 43.68,
+      "mean": 25.62,
+      "median": 25.6
+    },
+    "humidity": {
+      "min": 14.26,
+      "max": 99.98,
+      "mean": 71.48,
+      "median": 80.47
+    },
+    "ph": {
+      "min": 3.5,
+      "max": 9.94,
+      "mean": 6.47,
+      "median": 6.43
+    },
+    "rainfall": {
+      "min": 20.21,
+      "max": 298.56,
+      "mean": 103.46,
+      "median": 94.87
+    }
+  },
+  "dataset_file": "Crop_recommendation.csv",
+  "num_samples": 2200
+}

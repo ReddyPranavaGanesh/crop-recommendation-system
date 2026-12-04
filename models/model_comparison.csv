@@ -1,0 +1,5 @@
+Model,Scaling,Accuracy (%),Precision (%),Recall (%),F1-Score (%),5-Fold CV Accuracy (%)
+Random Forest,None (Tree-based),99.55,99.57,99.55,99.55,99.38
+SVM,StandardScaler,98.41,98.56,98.41,98.4,97.9
+Decision Tree,None (Tree-based),97.95,98.06,97.95,97.94,98.52
+KNN,StandardScaler,97.95,98.04,97.95,97.93,96.53
