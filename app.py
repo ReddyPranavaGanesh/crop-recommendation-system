@@ -1,3 +1,15 @@
+# ==========================================
+# PROJECT: AI-Based Smart Crop Recommendation System
+# ==========================================
+
+# TEAM MEMBERS:
+# 1.Nitya M -2026EC0 
+# 2.Radhika Rajput -2026EC0060 
+# 3.Reddy Pranava Ganesh -2026EC0178
+# 4.Prabhjot singh -2026EC0059 
+
+# ==========================================
+
 """Step 4: Modern, agriculture-themed Streamlit app for AI Crop Recommendation.
 
 Loads the pre-trained model from `models/` without retraining and provides:
